@@ -5,8 +5,7 @@
 ## Papers to be reviewed
 1. (2018) [Building An Anomaly Detection Engine (ADE) For IoT Smart Applications](https://www.sciencedirect.com/science/article/pii/S1877050918311013)
    * _Write here the review!_
-1. (2016) [Real World City Event Extraction from Twitter Data Streams]  
-(https://www.sciencedirect.com/science/article/pii/S1877050916322141)
+1. (2016) [Real World City Event Extraction from Twitter Data Streams](https://www.sciencedirect.com/science/article/pii/S1877050916322141)
    * _Write here the review!_
 1. (2019) [Not all bugs are the same: Understanding, characterizing, and classifying bug types](https://www.sciencedirect.com/science/article/pii/S0164121219300536)
    * _Write here the review!_
